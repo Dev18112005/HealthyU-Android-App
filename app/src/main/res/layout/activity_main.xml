@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Heading -->
+        <TextView
+            android:text="🏥 HealthyU"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#00796B"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="36dp"
+            android:shadowColor="#80FFFFFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Glass Card for Buttons -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/medical_card_bg"
+            android:padding="22dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/bmiBtn"
+                android:text="🧮  BMI Calculator"
+                style="@style/MedicalButtonStyle" />
+
+            <Button
+                android:id="@+id/waterBtn"
+                android:text="💧  Water Reminder"
+                style="@style/MedicalButtonStyle" />
+
+            <Button
+                android:id="@+id/stepBtn"
+                android:text="🚶  Step Counter"
+                style="@style/MedicalButtonStyle" />
+
+            <Button
+                android:id="@+id/dietBtn"
+                android:text="🥗  Diet Plan"
+                style="@style/MedicalButtonStyle" />
+
+            <Button
+                android:id="@+id/tipsBtn"
+                android:text="💡  Health Tips"
+                style="@style/MedicalButtonStyle" />
+
+            <Button
+                android:id="@+id/profileBtn"
+                android:text="👤  Profile"
+                style="@style/MedicalButtonStyle" />
+
+            <Button
+                android:id="@+id/aboutBtn"
+                android:text="ℹ️  About"
+                style="@style/MedicalButtonStyle" />
+
+            <Button
+                android:id="@+id/nearbyBtn"
+                android:text="🏥  Nearby Hospitals"
+                style="@style/MedicalButtonStyle" />
+        </LinearLayout>
+
+        <!-- Footer quote -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="“Your health is our priority — Stay HealthyU.”"
+            android:textColor="#004D40"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

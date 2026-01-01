@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/medical_gradient_bg"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:id="@+id/mealContainer"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:text="🍽️ Your Daily Diet Plan"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#004D40"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="28dp"
+            android:shadowColor="#66FFFFFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Sample Meal Card -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/medical_card_bg"
+            android:padding="22dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="18dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="🍳 Breakfast"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Oats + Milk + Fresh Fruit"
+                android:textSize="16sp"
+                android:textColor="#004D40"
+                android:layout_marginTop="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- Add Meal Button -->
+        <Button
+            android:id="@+id/btnAddMeal"
+            android:text="+ Add Meal"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:fontFamily="@font/poppins_semibold"
+            android:background="@drawable/medical_button_bg"
+            android:layout_marginTop="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

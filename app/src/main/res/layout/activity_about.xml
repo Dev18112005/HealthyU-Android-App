@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#E0F7FA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 🩺 Card Container -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@drawable/about_card_medical"
+        android:elevation="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- App Name -->
+        <TextView
+            android:text="🩵 HealthyU"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#00796B"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginBottom="14dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Developer Info -->
+        <TextView
+            android:text="Developed by DEV AGARWAL"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#004D40"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginBottom="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- App Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:fontFamily="@font/poppins"
+            android:gravity="center"
+            android:text="A modern health companion to track your BMI, steps, hydration, and wellness — all in one futuristic app."
+            android:textColor="#006064"
+            android:textSize="16sp" />
+
+        <!-- Version -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_medium"
+            android:text="Version 2.0 • 2030 Edition"
+            android:textColor="#0097A7"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+</LinearLayout>

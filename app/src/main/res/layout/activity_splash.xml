@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:src="@drawable/logo"
+        android:layout_centerInParent="true"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:contentDescription="App Logo" />
+
+    <TextView
+        android:text="HealthyU"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins_bold"
+        android:layout_below="@id/logoImage"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:shadowColor="#66111111"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:text="Your Health • Your Power"
+        android:textColor="#E0F7FA"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_medium"
+        android:layout_below="@id/logoImage"
+        android:layout_marginTop="60dp"
+        android:layout_centerHorizontal="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</RelativeLayout>

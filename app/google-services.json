@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "334380991903",
+    "project_id": "healthyu-7b2ca",
+    "storage_bucket": "healthyu-7b2ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:334380991903:android:d60729f08b423bd2c5a9aa",
+        "android_client_info": {
+          "package_name": "com.example.healthyu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRH7Z0dehpnS5mcHv1JRP9L2t7qSC04ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
